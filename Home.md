@@ -30,4 +30,3 @@ KVITOK объединяет в одном пользовательском ин�
 - [Репозиторий проекта](https://github.com/fpmi-hci-2026/hci-10-project-group-2)
 - [Анализ конкурентов](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/companalisys.md)
 - [Анкета пользователя KVITOK](https://forms.gle/5rem6LL1U5jkxars8)
-Welcome to the hci-10-project-group-2 wiki!
