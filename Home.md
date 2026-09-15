@@ -1,6 +1,9 @@
 # KVITOK. Документация проекта
 
-![Логотип](img/logo.png)
+<div align="center">
+  <img src="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/logo.png" width="350" alt="Лого">
+</div>
+
 
 KVITOK — концепция цифрового сервиса для поиска, покупки и хранения междугородних автобусных билетов.
 
