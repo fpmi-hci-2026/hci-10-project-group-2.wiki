@@ -24,7 +24,7 @@
 
 ## Диаграмма
 
-![Use Case — KVITOK](img/UseCase.jpeg)
+![Use Case — KVITOK](img/UseCase.png)
 
 ## Пояснение
 
