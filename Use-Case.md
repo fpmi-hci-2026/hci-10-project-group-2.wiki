@@ -24,7 +24,9 @@
 
 ## Диаграмма
 
-![Use Case — KVITOK](img/UseCase.png)
+<div align="center">
+  <img src="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/UseCase.png" width="350" alt="Use Case — KVITOK">
+</div>
 
 ## Пояснение
 
