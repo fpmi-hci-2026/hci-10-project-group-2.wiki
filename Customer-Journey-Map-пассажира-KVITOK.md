@@ -146,6 +146,6 @@
 
 [Открыть Customer Journey Map KVITOK](https://uxpressia.com/w/613JE/m/Qlxgg?tagId=noTag)
 
-К сожалению, общий доступ является платной функцией.
+К сожалению, общий доступ является платной функцией UXPRESSIA.
 
 ![Customer Journey Map пассажира KVITOK](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/KVITOK-CJM-import.png?raw=true)
