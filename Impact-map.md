@@ -43,5 +43,5 @@
 ## 5. Черновик карты влияния (Impact Map)
 
 <div align="center">
-  <img src="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/Impact_map.png" width="1500" alt="Импакт карта">
+  <img src="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/Impact_map.png" width="2200" alt="Импакт карта">
 </div>
