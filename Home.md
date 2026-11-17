@@ -45,6 +45,7 @@ KVITOK объединяет в одном пользовательском ин�
 - [[Impact map]]
 - [[EventStorming]]
 - [[Event-Modeling]]
+- [[C4‐Model]]
 
 ## Ссылки
 
