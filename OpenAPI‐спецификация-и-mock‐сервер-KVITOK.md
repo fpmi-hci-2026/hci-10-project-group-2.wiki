@@ -40,22 +40,23 @@ curl -X GET "[https://virtserver.swaggerhub.com/bsu-2fd/kvitok-api/1.0.0/trips](
 | 6 | `POST /tickets/validate` | Проверка билета | 200 | Билет проверен |
 
 ### 4.1 `GET /trips`
-![GET /trips](img/get_trip.png?raw=true)
+![GET /trips](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/get_trip.png?raw=true)
 
 ### 4.2 `GET /trips/{id}/seats`
-![GET /trips/{id}/seats](https://github.com/ORG/REPO/blob/main/img/get_tid_seats.png?raw=true)
+![GET /trips/{id}/seats](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/get_tid_seats.png?raw=true)
 
 ### 4.3 `POST /orders`
-![POST /orders](https://github.com/ORG/REPO/blob/main/img/post_orders.png?raw=true)
+![POST /orders](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/post_orders.png?raw=true)
 
 ### 4.4 `POST /orders/{id}/payment`
-![POST /orders/{id}/payment](https://github.com/ORG/REPO/blob/main/img/post_orders_id.png?raw=true)
+![POST /orders/{id}/payment](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/post_orders_id.png?raw=true)
 
 ### 4.5 `GET /tickets/{id}/refund`
-![GET /tickets/{id}/refund](https://github.com/ORG/REPO/blob/main/img/get_tickets_refund.png?raw=true)
+![GET /tickets/{id}/refund](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/get_tickets_refund.png?raw=true)
 
 ### 4.6 `POST /tickets/validate`
-![POST /tickets/validate](https://github.com/ORG/REPO/blob/main/img/post_tickets_validate.png?raw=true)
+![POST /tickets/validate](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/post_tickets_validate.png?raw=true)
+
 
 ## 5. Вывод
 
