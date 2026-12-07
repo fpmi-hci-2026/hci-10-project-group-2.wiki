@@ -49,7 +49,7 @@ KVITOK объединяет в одном пользовательском ин�
 - [[User Stories]]
 - [[API проекта KVITOK]]
 - [[OpenAPI‐спецификация и mock‐сервер KVITOK]]
-- [[MCP-сервер KVITOK]]
+- [[MCP‐сервер KVITOK]]
 - [[Инфраструктура и CI/CD]]
 
 ## Ссылки
