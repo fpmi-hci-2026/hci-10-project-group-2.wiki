@@ -20,22 +20,22 @@
 
 ## 2. Управление проектом
 
-Используется GitHub Projects (колонки To do, In progress, To check, Done). Каждая задача оформлена как issue. Готовая задача переходит в To check, её проверяет другой участник, затем она переносится в Done. Для коммуникации используется _укажите мессенджер_.
+Используется GitHub Projects (колонки To do, In progress, To check, Done). Каждая задача оформлена как issue. Готовая задача переходит в To check, её проверяет другой участник, затем она переносится в Done. Для коммуникации используется Telegram.
 
 ### План работ
 
 | № | Задача | Исполнитель |
 |---|---|---|
-| 1 | Создать ветки development/production в трёх репозиториях | _имя_ |
-| 2 | Каркас backend на FastAPI, эндпоинт /health, тесты | _имя_ |
-| 3 | Физическая схема PostgreSQL (.sql) | _имя_ |
-| 4 | Dockerfile и docker-compose (backend, db) | _имя_ |
-| 5 | GitHub Actions: тесты, Swagger, сборка Docker | _имя_ |
-| 6 | SonarCloud и Quality Gate | _имя_ |
-| 7 | Деплой backend на Render | _имя_ |
-| 8 | MCP-сервер, тесты, README | _имя_ |
-| 9 | Hello World для веба и мобильного приложения | _имя_ |
-| 10 | Wiki, GitHub Pages, диаграммы PlantUML | _имя_ |
+| 1 | Создать ветки development/production в трёх репозиториях | Даниил Жерносек |
+| 2 | Каркас backend на FastAPI, эндпоинт /health, тесты | Даниил Пальчик |
+| 3 | Физическая схема PostgreSQL (.sql) | Лена Чиж |
+| 4 | Dockerfile и docker-compose (backend, db) | Даниил Пальчик |
+| 5 | GitHub Actions: тесты, Swagger, сборка Docker | Даниил Жерносек |
+| 6 | SonarCloud и Quality Gate | Лена Чиж |
+| 7 | Деплой backend на Render | Даниил Пальчик |
+| 8 | MCP-сервер, тесты, README | Даниил Жерносек |
+| 9 | Hello World для веба и мобильного приложения | Лена Чиж |
+| 10 | Wiki, GitHub Pages, диаграммы PlantUML | Лена Чиж |
 | 11 | Отчёт о вкладе участников | все |
 
 ## 3. Архитектура контейнеров
@@ -70,7 +70,7 @@ Dev --> WEB
 @enduml
 ```
 
-_Вставьте сюда изображение диаграммы, отрисованное на plantuml.com._
+![Описание](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/infra_diagram.png?raw=true)
 
 | Контейнер | Образ / сборка | Порт | Назначение |
 |---|---|---|---|
@@ -94,9 +94,9 @@ docker compose --profile quality up sonarqube
 ```
 
 Hello World для каждого окружения:
-- backend: `GET /health`;
-- веб: _укажите страницу Next.js_;
-- мобильное приложение: _укажите стартовый экран_.
+- backend: `GET /health` возвращает `{"status":"ok","message":"Hello, KVITOK!"}`;
+- веб: главная страница Next.js (`/`) с заголовком «Hello, KVITOK!» и кнопкой проверки `GET /health` у backend;
+- мобильное приложение: стартовый экран `MainActivity` (Kotlin, Jetpack Compose) с текстом «Hello, KVITOK!».ан_.
 
 ## 5. CI/CD (GitHub Actions)
 
@@ -125,31 +125,16 @@ Hello World для каждого окружения:
 
 ## 7. Развёртывание на Render
 
-Backend развёрнут на Render как Web Service из Dockerfile. Деплой запускается автоматически после успешного CI в ветке `production`.
+Backend развёрнут на Render как Web Service из Dockerfile (сервис `kvitok-api`, ветка `production`, автодеплой после успешного CI). Порт задаётся переменной окружения `PORT`, которую Render передаёт контейнеру; `Dockerfile` её учитывает.
 
-- Адрес сервиса: _укажите URL_
-- Проверка: `<URL>/health`, документация Swagger: `<URL>/docs`
+- Адрес сервиса: https://kvitok-api.onrender.com
+- Проверка: https://kvitok-api.onrender.com/health, документация Swagger: https://kvitok-api.onrender.com/docs
 
-Веб-приложение: _локально или укажите URL_.
+Бесплатный тариф Render «засыпает» после простоя, поэтому первый запрос может занять около минуты.
 
-Скриншоты: _вставьте страницу сервиса Render и ответ /health._
+Веб-приложение запускается локально (`docker compose up`, порт 3000).
 
-## 8. Вклад участников
-
-Статистика получена командами:
-
-```bash
-git shortlog -sne --all
-git log --author="Имя" --oneline | wc -l
-```
-
-| Участник | Коммитов | Реализованные задачи |
-|---|---|---|
-| Лена Чиж | _число_ | _задачи_ |
-| Даниил Пальчик | _число_ | _задачи_ |
-| Даниил Жерносек | _число_ | _задачи_ |
-
-## 9. Связанные страницы
+## 8. Связанные страницы
 
 - [MCP-сервер KVITOK](MCP-сервер-KVITOK)
 - [API проекта KVITOK](API-проекта-KVITOK)
