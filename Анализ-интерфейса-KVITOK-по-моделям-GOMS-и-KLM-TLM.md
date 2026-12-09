@@ -1,4 +1,6 @@
+# Лабораторная работа № 6. Этап 5
 
+## Анализ интерфейса KVITOK по моделям GOMS и KLM/TLM
 
 **Проект:** KVITOK — сервис поиска и покупки автобусных билетов по Беларуси.
 
@@ -9,6 +11,8 @@
 - выполнено сравнение вариантов и методов ввода, сформулированы рекомендации.
 
 **Итого:** 15 расчётных моделей — 12 GOMS для веба и 3 TLM для мобильного приложения.
+
+
 ---
 
 ## 1. Цель и задачи этапа
@@ -30,12 +34,12 @@
 
 | Приложение | Форма | Скриншот |
 |---|---|---|
-| Web | Поиск билетов на главной | `img/web-search-form.png` |
-| Web | Вход в аккаунт | `img/web-login-form.png` |
-| Web | Оформление билета | `img/web-checkout-form.png` |
-| Mobile | Поиск рейса | `img/mobile-search-form.png` |
-| Mobile | Оформление билета | `img/mobile-checkout-form.png` |
-| Mobile | Вход в аккаунт | `img/mobile-login-form.png` |
+| Web | Поиск билетов на главной | [web-search-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-search-form.png) |
+| Web | Вход в аккаунт | [web-login-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-login-form.png) |
+| Web | Оформление билета | [web-checkout-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-checkout-form.png) |
+| Mobile | Поиск рейса | [mobile-search-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-search-form.png) |
+| Mobile | Оформление билета | [mobile-checkout-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-checkout-form.png) |
+| Mobile | Вход в аккаунт | [mobile-login-form.png](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-login-form.png) |
 
 ---
 
@@ -87,7 +91,7 @@
 
 ### 4.1. Форма «Поиск билетов»
 
-![Форма поиска билетов на главной странице](img/web-search-form.png)
+[![Форма поиска билетов на главной странице](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-search-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-search-form.png)
 
 **Тестовое задание:** найти рейсы «Мінск → Віцебск» на дату через два дня, для 2 пассажиров, с ценой до 20 BYN.
 
@@ -133,7 +137,7 @@
 
 ### 4.2. Форма «Вход в аккаунт»
 
-![Форма входа в аккаунт](img/web-login-form.png)
+[![Форма входа в аккаунт](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-login-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-login-form.png)
 
 **Тестовое задание:** войти в существующий аккаунт `test.user@example.com`.
 
@@ -161,7 +165,7 @@
 
 ### 4.3. Форма «Оформление билета»
 
-![Форма оформления билета](img/web-checkout-form.png)
+[![Форма оформления билета](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-checkout-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-checkout-form.png)
 
 **Тестовое задание:** оплатить билет, выбрав способ «ЕРИП», подтвердить согласие и нажать «Оплатить».
 
@@ -204,7 +208,7 @@
 | 11 | Оформление | B — ручной ввод | Только мышь | 18,85 |
 | 12 | Оформление | B — ручной ввод | Клавиатура + Tab | 10,65 |
 
-![Сравнение 12 моделей GOMS для веб-приложения](img/web-goms-comparison.png)
+[![Сравнение 12 моделей GOMS для веб-приложения](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-goms-comparison.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-goms-comparison.png)
 
 **Ключевые наблюдения:**
 
@@ -229,7 +233,7 @@
 
 ### 6.1. Форма «Поиск рейса»
 
-![Мобильная форма поиска рейса](img/mobile-search-form.png)
+[![Мобильная форма поиска рейса](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-search-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-search-form.png)
 
 **Тестовое задание:** выбрать «Мінск → Віцебск», дату через два дня, 2 пассажиров и нажать «Найти билеты».
 
@@ -252,7 +256,7 @@
 
 ### 6.2. Форма «Оформление билета»
 
-![Мобильная форма оформления билета](img/mobile-checkout-form.png)
+[![Мобильная форма оформления билета](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-checkout-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-checkout-form.png)
 
 **Тестовое задание:** выбрать «ЕРИП», подтвердить согласие и нажать «Оплатить».
 
@@ -274,7 +278,7 @@
 
 ### 6.3. Форма «Вход в аккаунт»
 
-![Мобильная форма входа](img/mobile-login-form.png)
+[![Мобильная форма входа](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-login-form.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-login-form.png)
 
 **Тестовое задание:** ввести `test.user@example.com` и нажать «Войти».
 
@@ -299,7 +303,7 @@
 | 2 | Оформление билета | 6,80 |
 | 3 | Вход в аккаунт | 9,70 |
 
-![Сравнение моделей TLM для мобильного приложения](img/mobile-tlm-comparison.png)
+[![Сравнение моделей TLM для мобильного приложения](https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-tlm-comparison.png)](https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-tlm-comparison.png)
 
 **Ключевые наблюдения:**
 
