@@ -64,19 +64,103 @@ usability-тестирования»: проверка соответствия 
 | Мобильное PWA | HTML/CSS/ES-модули, нижняя навигация, офлайн-кэш, QR | главная, результаты, выбор места, оформление, билеты, билет, возврат |
 | API | Демонстрационный FastAPI + PostgreSQL, вход по e-mail, демо-оплата | поиск, заказ, оплата, билеты, возврат |
 
-Скриншоты прототипа, использованные при подготовке заданий:
+### Скриншоты экранов, участвовавших в тестировании
 
-- Web: [`web-01-home-desktop.png`](../img/web-01-home-desktop.png),
-  [`web-02-results-desktop.png`](../screenshots/web-02-results-desktop.png),
-  [`web-04-checkout-desktop.png`](../screenshots/web-04-checkout-desktop.png),
-  [`web-06-ticket-desktop.png`](../screenshots/web-06-ticket-desktop.png),
-  [`web-07-refund-modal.png`](../screenshots/web-07-refund-modal.png);
-- Mobile: [`mobile-01-home.png`](../screenshots/mobile-01-home.png),
-  [`mobile-02-results.png`](../screenshots/mobile-02-results.png),
-  [`mobile-04-seat-selected.png`](../screenshots/mobile-04-seat-selected.png),
-  [`mobile-05-checkout.png`](../screenshots/mobile-05-checkout.png),
-  [`mobile-07-ticket.png`](../screenshots/mobile-07-ticket.png),
-  [`mobile-08-refund.png`](../screenshots/mobile-08-refund.png).
+Клик по изображению открывает полноразмерный скриншот в командном
+репозитории:
+[`hci-10-project-group-2/img/`](https://github.com/fpmi-hci-2026/hci-10-project-group-2/tree/main/img).
+Локальные копии скриншотов лежат в [`docs/lab6-stage1/img/`](img/).
+
+<table>
+  <tr>
+    <th align="left">Web</th>
+    <th align="left">Mobile PWA</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-01-home-desktop.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-01-home-desktop.png" alt="Web: главная страница" width="420">
+      </a>
+      <br><sub>W1 — главная и форма поиска</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-01-home.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-01-home.png" alt="Mobile: главная страница" width="190">
+      </a>
+      <br><sub>M1 — главная и форма поиска</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-02-results-desktop.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-02-results-desktop.png" alt="Web: результаты поиска" width="420">
+      </a>
+      <br><sub>W1 — результаты поиска и фильтры</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-02-results.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-02-results.png" alt="Mobile: результаты поиска" width="190">
+      </a>
+      <br><sub>M1 — результаты и фильтр цены</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-03-seats-desktop.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-03-seats-desktop.png" alt="Web: выбор места" width="420">
+      </a>
+      <br><sub>W2 — выбор места</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-04-seat-selected.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-04-seat-selected.png" alt="Mobile: выбор места" width="190">
+      </a>
+      <br><sub>M2 — выбор места</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-04-checkout-desktop.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-04-checkout-desktop.png" alt="Web: оформление билета" width="420">
+      </a>
+      <br><sub>W2 — оформление и оплата</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-05-checkout.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-05-checkout.png" alt="Mobile: оформление билета" width="190">
+      </a>
+      <br><sub>M2 — оформление и выбор «ЕРИП»</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-06-ticket-desktop.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-06-ticket-desktop.png" alt="Web: страница билета с QR" width="420">
+      </a>
+      <br><sub>W3 — билет и QR-код</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-07-ticket.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-07-ticket.png" alt="Mobile: страница билета с QR" width="190">
+      </a>
+      <br><sub>M3 — билет и QR-код (в т. ч. офлайн)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/web-07-refund-modal.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/web-07-refund-modal.png" alt="Web: окно возврата билета" width="420">
+      </a>
+      <br><sub>W4 — окно возврата</sub>
+    </td>
+    <td>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-2/blob/main/img/mobile-08-refund.png">
+        <img src="https://raw.githubusercontent.com/fpmi-hci-2026/hci-10-project-group-2/main/img/mobile-08-refund.png" alt="Mobile: шторка возврата билета" width="190">
+      </a>
+      <br><sub>M4 — шторка возврата</sub>
+    </td>
+  </tr>
+</table>
 
 Тестирование проводилось на демонстрационных данных проекта: маршрут
 «Мінск → Віцебск», рейс 20:59, 9 декабря, цена 31,00 BYN, демо-аккаунт
